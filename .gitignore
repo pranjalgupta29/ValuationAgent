@@ -1,0 +1,34 @@
+# Environment variables (sensitive credentials)
+.env
+
+# Kite session token (sensitive auth data)
+kite_session.json
+
+# SQLite database (runtime data)
+checkpoints.db
+
+# Cache files (runtime data)
+valuation_cache.json
+*.json.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Claude Code local settings
+.claude/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
